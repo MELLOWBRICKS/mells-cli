@@ -1,0 +1,36 @@
+{
+  "name": "mells-cli",
+  "version": "1.0.1",
+  "description": "Interactive DevOps portfolio CLI - Meet Melbin Kuriakose",
+  "type": "module",
+  "main": "bin/index.js",
+  "bin": {
+    "mells-cli": "./bin/index.js"
+  },
+  "scripts": {
+    "start": "node bin/index.js"
+  },
+  "keywords": [
+    "cli",
+    "portfolio",
+    "devops",
+    "linux",
+    "interactive",
+    "terminal"
+  ],
+  "author": "Melbin Kuriakose <melbinmk04@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mellowbricks/mells-cli"
+  },
+  "homepage": "https://mellowbricks.co.in",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1",
+    "open": "^10.0.3"
+  }
+}
