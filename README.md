@@ -2,22 +2,17 @@
 
 Interactive command-line portfolio tool.
 
-## Installation
+## Installation & Usage
 
-Run directly with npx (no installation required):
-
-```bash
-npx mells-cli
-```
-
-Or install globally:
+Simply download/clone the repository and run:
 
 ```bash
-npm install -g mells-cli
-mells-cli
+./mells-cli
 ```
 
-## Usage
+No installation needed - works out of the box!
+
+## Commands
 
 Once launched, type `help` to see available commands.
 
