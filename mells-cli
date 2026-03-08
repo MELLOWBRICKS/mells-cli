@@ -1,0 +1,5 @@
+#!/bin/bash
+# Direct CLI wrapper - no npm install needed
+
+SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
+NODE_PATH="$SCRIPT_DIR/node_modules" node "$SCRIPT_DIR/bin/index.js" "$@"
